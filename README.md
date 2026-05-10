@@ -16,7 +16,7 @@
 - [文档预览](https://www.lingdou.top/ld-ai-design/#/landing)
 
 ## AI Design 管理端预览  
-![灵豆设计预览图](http://oss.lingdou.top/lingdou/bg_admin.png)
+![灵豆设计预览图](http://www.lingdou.top/lingdou/bg_admin.png)
 
 ## AI Design 首页预览  
 ![灵豆设计预览图](https://www.lingdou.top/lingdou/bg_index.png)
