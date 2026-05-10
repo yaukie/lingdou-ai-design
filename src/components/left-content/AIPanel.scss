@@ -1,0 +1,50 @@
+// 引入全局变量
+@import '../../../assets/styles/common.scss';
+
+.ai-panel {
+  @include flex-column;
+  gap: $spacing-16;
+
+  .ai-prompt {
+    @include input-base;
+    min-height: 100px;
+    resize: vertical;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .ai-btns {
+    display: flex;
+    gap: $spacing-8;
+    flex-wrap: wrap;
+
+    .ai-btn {
+      @include btn-base;
+      flex: 1;
+      min-width: 80px;
+      &.primary {
+        background: $primary;
+        color: #fff;
+        &:hover {
+          background: $primary-dark;
+        }
+      }
+      &.default {
+        border: 1px solid $gray-300;
+        color: $gray-700;
+        &:hover {
+          background: $gray-100;
+        }
+      }
+    }
+  }
+
+  .ai-tips {
+    font-size: 12px;
+    color: $gray-600;
+    padding: $spacing-8;
+    background: $gray-100;
+    border-radius: $radius-sm;
+    margin-top: auto;
+  }
+}

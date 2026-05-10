@@ -1,0 +1,34 @@
+// 引入全局变量
+@import '../../../assets/styles/common.scss';
+
+.tool-panel {
+  @include flex-column;
+  gap: $spacing-24;
+
+  .tool-card {
+    @include card;
+    padding: $spacing-16;
+    @include flex-column;
+    gap: $spacing-12;
+
+    .tool-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: $gray-900;
+    }
+
+    .tool-input {
+      @include input-base;
+      font-size: 13px;
+    }
+
+    .generate-btn {
+      @include btn-base;
+      background: $primary;
+      color: #fff;
+      &:hover {
+        background: $primary-dark;
+      }
+    }
+  }
+}

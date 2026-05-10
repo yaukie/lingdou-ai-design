@@ -1,0 +1,92 @@
+// 阿里橙主题 - 全局变量（统一维护，一键换肤）
+$primary: #FF4D29;        // 核心：阿里巴巴橙色
+$primary-light: #FFF5F2;  // 主色浅背景（选中/hover）
+$primary-dark: #E64328;   // 主色加深（按钮hover）
+$danger: #F53F3F;         // 危险色（删除/错误）
+$danger-light: #FEEEEE;   // 危险色浅背景
+$success: #00B42A;        // 成功色（完成/确认）
+$success-light: #F0FDF4;  // 成功色浅背景
+$warning: #FF7D00;        // 警告色（提示/提醒）
+$warning-light: #FFF8F0;  // 警告色浅背景
+
+// 中性灰阶（阿里系通用）
+$gray-100: #F7F8FA; // 最浅灰 - 全局背景
+$gray-200: #F2F2F2; // 浅灰 - 卡片/面板背景
+$gray-300: #E5E6EB; // 中灰 - 常规边框
+$gray-400: #DCDCDC; // 中灰 - 次要边框
+$gray-500: #C9CDD4; // 深灰 - 禁用边框
+$gray-600: #86909C; // 灰 - 次要文字/占位符
+$gray-700: #4E5969; // 深灰 - 常规文字
+$gray-800: #4c545e; // 深灰 - 常规文字
+$gray-900: #1D2129; // 近黑 - 主标题/重要文字
+
+// 间距规范（4px基准，8/12/16/24为常用）
+$spacing-2: 2px;
+$spacing-4: 4px;
+$spacing-6: 6px;
+$spacing-8: 8px;
+$spacing-12: 12px;
+$spacing-16: 16px;
+$spacing-24: 24px;
+$spacing-32: 32px;
+$spacing-40: 40px;
+
+// 圆角规范
+$radius-sm: 2px;    // 小圆角（按钮/输入框）
+$radius-base: 4px;  // 基础圆角（卡片/面板）
+$radius-lg: 8px;    // 大圆角（弹窗/模态框）
+
+// 阴影规范
+$shadow-sm: 0 2px 4px rgba(0,0,0,0.04);  // 轻阴影（卡片）
+$shadow-base: 0 4px 12px rgba(0,0,0,0.08); // 基础阴影（弹窗）
+$shadow-lg: 0 8px 24px rgba(0,0,0,0.12);  // 重阴影（悬浮层）
+
+// 通用混合器（复用样式逻辑，减少冗余）
+@mixin flex-center { // 水平垂直居中
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@mixin flex-between { // 水平两端对齐
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@mixin flex-column { // 垂直flex布局
+  display: flex;
+  flex-direction: column;
+}
+@mixin card { // 通用卡片样式
+  background-color: $gray-200;
+  border-radius: $radius-base;
+  border: 1px solid $gray-300;
+  box-shadow: $shadow-sm;
+}
+@mixin btn-base { // 通用按钮基础样式
+  padding: $spacing-8 $spacing-16;
+  border-radius: $radius-sm;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  &:hover { opacity: 0.9; }
+  &:disabled { cursor: not-allowed; opacity: 0.6; }
+}
+@mixin input-base { // 通用输入框基础样式
+  width: 100%;
+  padding: $spacing-8 $spacing-12;
+  border: 1px solid $gray-300;
+  border-radius: $radius-sm;
+  font-size: 14px;
+  color: $gray-900;
+  background: #fff;
+  transition: all 0.2s ease;
+  &:focus {
+    border-color: $primary;
+    box-shadow: 0 0 0 2px rgba(255,77,41,0.1); // 阿里橙聚焦阴影
+  }
+  &:disabled {
+    background: $gray-100;
+    color: $gray-600;
+    cursor: not-allowed;
+  }
+}

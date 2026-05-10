@@ -1,0 +1,60 @@
+// 引入全局变量
+@import '../../../assets/styles/common.scss';
+
+.mine-panel {
+  @include flex-column;
+
+  .mine-list {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-12;
+    height: calc(100% - 60px);
+    overflow-y: auto;
+
+    .mine-item {
+      @include flex-between;
+      padding: $spacing-12;
+      @include card;
+      gap: $spacing-8;
+
+      .mine-thumb {
+        width: 60px;
+        height: 40px;
+        border-radius: $radius-sm;
+        border: 1px solid $gray-300;
+        overflow: hidden;
+      }
+      .mine-info {
+        flex: 1;
+        @include flex-column;
+        gap: $spacing-4;
+      }
+      .mine-name {
+        font-size: 13px;
+        color: $gray-900;
+        @include ellipsis;
+      }
+      .mine-time {
+        font-size: 11px;
+        color: $gray-600;
+      }
+      .mine-actions {
+        display: flex;
+        gap: $spacing-8;
+        .action-btn {
+          font-size: 14px;
+          cursor: pointer;
+          &.open {
+            color: $primary;
+          }
+          &.delete {
+            color: $danger;
+          }
+          &:hover {
+            opacity: 0.8;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+// 引入全局变量
+@import '../../assets/styles/common.scss';
+
+.modal-mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  @include flex-center;
+  z-index: 2000;
+}
+
+.preview-content {
+  width: 90%;
+  max-width: 800px;
+  background: #fff;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  box-shadow: $shadow-lg;
+}
+
+.preview-header {
+  padding: $spacing-16;
+  border-bottom: 1px solid $gray-300;
+  @include flex-between;
+  align-items: center;
+
+  h4 {
+    font-size: 18px;
+    color: $gray-900;
+    font-weight: 600;
+  }
+
+  .modal-close {
+    width: 32px;
+    height: 32px;
+    @include flex-center;
+    border-radius: $radius-base;
+    color: $gray-600;
+    font-size: 20px;
+    &:hover {
+      background: $danger-light;
+      color: $danger;
+    }
+  }
+}
+
+.preview-body {
+  padding: $spacing-24;
+  @include flex-center;
+  background: $gray-100;
+
+  .preview-img {
+    max-width: 100%;
+    max-height: 70vh;
+    border-radius: $radius-base;
+    border: 1px solid $gray-300;
+    box-shadow: $shadow-sm;
+  }
+}

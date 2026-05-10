@@ -1,0 +1,107 @@
+// 引入全局变量
+@import '../../../assets/styles/common.scss';
+
+.layers-panel {
+  @include flex-column;
+
+  // 图层列表
+  .layer-list {
+    padding: $spacing-4 0;
+    max-height: calc(100vh - 200px);
+    overflow-y: auto;
+    gap: $spacing-4;
+    display: flex;
+    flex-direction: column;
+  }
+
+  // 图层项（核心：无截断）
+  .layer-item {
+    @include flex-between;
+    align-items: center;
+    padding: $spacing-8 $spacing-12;
+    border-radius: $radius-base;
+    cursor: pointer;
+    font-size: 14px;
+    background: $gray-200;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+
+    &:hover {
+      background: $primary-light;
+    }
+    &.active {
+      background: $primary-light;
+      border-left: 3px solid $primary;
+      color: $primary;
+      font-weight: 500;
+    }
+
+    .layer-left {
+      @include flex-center;
+      gap: $spacing-8;
+      flex-shrink: 0;
+    }
+
+    input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .layer-icon {
+      font-size: 16px;
+      flex-shrink: 0;
+      color: $gray-700;
+      &.active { color: $primary; }
+    }
+
+    .layer-name {
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: $gray-700;
+      &.active { color: $primary; }
+    }
+
+    // 图层操作栏
+    .layer-actions {
+      @include flex-center;
+      gap: $spacing-4;
+      flex-shrink: 0;
+
+      .layer-action-btn {
+        width: 24px;
+        height: 24px;
+        @include flex-center;
+        border-radius: $radius-sm;
+        background: #fff;
+        color: $gray-700;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        &:hover {
+          background: $gray-300;
+          color: $primary;
+        }
+        &.danger {
+          color: $danger;
+          &:hover {
+            background: $danger-light;
+            color: $danger;
+          }
+        }
+      }
+    }
+  }
+
+  // 空图层提示
+  .empty-layer {
+    @include flex-center;
+    height: 100px;
+    text-align: center;
+    color: $gray-600;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+}

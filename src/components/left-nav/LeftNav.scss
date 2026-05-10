@@ -1,0 +1,42 @@
+// 引入全局变量
+@import '../../assets/styles/common.scss';
+
+.left-nav {
+  width: 60px;
+  height: 100%;
+  background: #fff;
+  border-right: 1px solid $gray-300;
+  @include flex-column;
+  align-items: center;
+  padding: $spacing-24 0;
+  gap: $spacing-16;
+
+  .nav-item {
+    width: 48px;
+    height: 48px;
+    @include flex-center;
+    flex-direction: column;
+    gap: $spacing-4;
+    border-radius: $radius-base;
+    cursor: pointer;
+    color: $gray-600;
+    transition: all 0.2s ease;
+
+    .nav-icon {
+      font-size: 18px;
+    }
+    .nav-text {
+      font-size: 12px;
+    }
+    // 选中状态（阿里橙主题）
+    &.active {
+      background: $primary-light;
+      color: $primary;
+      font-weight: 500;
+    }
+    &:hover:not(.active) {
+      background: $gray-100;
+      color: $gray-900;
+    }
+  }
+}

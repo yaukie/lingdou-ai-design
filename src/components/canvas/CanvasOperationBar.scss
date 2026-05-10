@@ -1,0 +1,37 @@
+// 引入全局变量
+@import '../../assets/styles/common.scss';
+
+.canvas-operation-bar {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  @include flex-center;
+  gap: $spacing-4;
+  background: #fff;
+  border: 1px solid $gray-300;
+  border-radius: $radius-base;
+  padding: $spacing-4 $spacing-8;
+  box-shadow: $shadow-sm;
+  z-index: 20;
+
+  .op-btn {
+    width: 32px;
+    height: 32px;
+    @include flex-center;
+    border-radius: $radius-sm;
+    color: $gray-700;
+    cursor: pointer;
+    &:hover {
+      background: $primary-light;
+      color: $primary;
+    }
+    &.delete {
+      color: $danger;
+      &:hover {
+        background: $danger-light;
+        color: $danger;
+      }
+    }
+  }
+}

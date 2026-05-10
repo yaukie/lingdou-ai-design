@@ -1,0 +1,37 @@
+// 引入全局变量
+@import '../../assets/styles/common.scss';
+.canvas-contextmenu {
+  position: absolute;
+  min-width: 120px;
+  background: #fff;
+  border: 1px solid $gray-300;
+  border-radius: $radius-base;
+  box-shadow: $shadow-base;
+  z-index: 500;
+  padding: $spacing-4 0;
+
+  .menu-item {
+    padding: $spacing-8 $spacing-16;
+    font-size: 14px;
+    color: $gray-700;
+    cursor: pointer;
+    &:hover {
+      background: $primary-light;
+      color: $primary;
+    }
+    &.divider {
+      height: 1px;
+      padding: 0;
+      margin: $spacing-4 0;
+      background: $gray-300;
+      cursor: default;
+    }
+    &.danger {
+      color: $danger;
+      &:hover {
+        background: $danger-light;
+        color: $danger;
+      }
+    }
+  }
+}

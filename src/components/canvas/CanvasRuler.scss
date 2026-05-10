@@ -1,0 +1,127 @@
+// 引入全局变量
+@import '../../assets/styles/common.scss';
+
+.canvas-ruler {
+  position: absolute;
+  background: $gray-200;
+  border-bottom: 1px solid $gray-300;
+  border-right: 1px solid $gray-300;
+  color: $gray-700;
+  font-size: 12px;
+  z-index: 10;
+  box-sizing: border-box; // 盒模型优化
+
+  // 水平标尺
+  &.ruler-h {
+    top: 0;
+    left: 0;
+    height: var(--ruler-size, 28px);
+    width: 100%;
+    padding-left: var(--ruler-size, 28px); // 避开垂直标尺区域
+    overflow: hidden; // 防止刻度溢出
+  }
+
+  // 垂直标尺
+  &.ruler-v {
+    top: 0;
+    left: 0;
+    width: var(--ruler-size, 28px);
+    height: 100%;
+    padding-top: var(--ruler-size, 28px); // 避开水平标尺区域
+    overflow: hidden; // 防止刻度溢出
+  }
+
+  // 标尺刻度通用样式
+  .ruler-tick {
+    position: absolute;
+    background: $gray-400;
+    box-sizing: border-box;
+
+    // 大刻度（500px间隔，突出显示）
+    &.tick-mega {
+      background: $primary;
+      z-index: 2;
+    }
+
+    // 主刻度（100px间隔）
+    &.tick-main {
+      background: $gray-900;
+      z-index: 1;
+    }
+
+    // 子刻度（10px间隔）
+    &.tick-sub {
+      background: $gray-600;
+      z-index: 0;
+    }
+
+    // 水平刻度高度区分
+    &.tick-h {
+      top: 0;
+      width: 1px;
+      &.tick-mega { height: 100%; }
+      &.tick-main { height: 80%; }
+      &.tick-sub { height: 50%; }
+    }
+
+    // 垂直刻度宽度区分
+    &.tick-v {
+      left: 0;
+      height: 1px;
+      &.tick-mega { width: 100%; }
+      &.tick-main { width: 80%; }
+      &.tick-sub { width: 50%; }
+    }
+
+    // 刻度文字
+    .tick-text {
+      position: absolute;
+      color: $gray-800;
+      font-size: 11px;
+      white-space: nowrap;
+      transform: translate(-50%, -50%); // 居中对齐
+    }
+
+    // 水平刻度文字
+    &.tick-h .tick-text {
+      top: 100%;
+      left: 50%;
+      margin-top: 2px;
+    }
+
+    // 垂直刻度文字
+    &.tick-v .tick-text {
+      left: 100%;
+      top: 50%;
+      margin-left: 2px;
+    }
+
+    // 大刻度文字强化
+    &.tick-mega .tick-text {
+      font-weight: 600;
+      color: $primary;
+    }
+  }
+
+  // 标尺光标
+  .ruler-cursor {
+    position: absolute;
+    background: $primary;
+    opacity: 0.8; // 半透明提升体验
+    z-index: 11;
+    pointer-events: none; // 不遮挡鼠标事件
+
+    &.cursor-h {
+      width: 100%;
+      height: 1px;
+      // 增加光标视觉辨识度
+      box-shadow: 0 0 2px rgba($primary, 0.5);
+    }
+
+    &.cursor-v {
+      width: 1px;
+      height: 100%;
+      box-shadow: 0 0 2px rgba($primary, 0.5);
+    }
+  }
+}

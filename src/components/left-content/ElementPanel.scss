@@ -1,0 +1,38 @@
+// 引入全局变量
+@import '../../../assets/styles/common.scss';
+
+.element-panel {
+  @include flex-column;
+
+  .element-list {
+    @include flex-center;
+    flex-wrap: wrap;
+    gap: $spacing-12;
+    height: calc(100% - 60px);
+    align-content: flex-start;
+    padding-top: $spacing-8;
+
+    .element-item {
+      width: 60px;
+      height: 60px;
+      @include flex-center;
+      flex-direction: column;
+      gap: $spacing-4;
+      border-radius: $radius-base;
+      cursor: pointer;
+      color: $gray-700;
+      &:hover {
+        background: $primary-light;
+        color: $primary;
+      }
+
+      .element-icon {
+        font-size: 20px;
+      }
+      .element-name {
+        font-size: 12px;
+        @include ellipsis;
+      }
+    }
+  }
+}

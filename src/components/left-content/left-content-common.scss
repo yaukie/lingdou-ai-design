@@ -1,0 +1,373 @@
+// 左侧面板公共样式 - 阿里橙主题
+$primary: #FF4D29;
+$primary-light: #FFF2F0;
+$danger: #F53F3F;
+$text: #1D2129;
+$text-light: #86909C;
+$border: #E5E6EB;
+$bg: #FFFFFF;
+$hover: #F7F8FA;
+
+// 面板基础容器
+.panel-container {
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: $bg;
+}
+
+// 面板标题
+.panel-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: $text;
+  margin-bottom: 12px;
+  line-height: 24px;
+}
+
+// 搜索框
+.panel-search {
+  width: 100%;
+  height: 32px;
+  border: 1px solid $border;
+  border-radius: 4px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  font-size: 14px;
+  color: $text;
+  margin-bottom: 12px;
+  outline: none;
+  transition: all 0.2s;
+
+  &:focus {
+    border-color: $primary;
+    box-shadow: 0 0 0 2px rgba(255,77,41,0.1);
+  }
+
+  &::placeholder {
+    color: $text-light;
+  }
+}
+
+// 标签栏
+.panel-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: 4px;
+
+  &::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $border;
+    border-radius: 2px;
+  }
+
+  .tab-item {
+    padding: 4px 12px;
+    font-size: 14px;
+    color: $text-light;
+    background: $bg;
+    border: 1px solid $border;
+    border-radius: 20px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.2s;
+
+    &.active {
+      background: $primary;
+      color: #FFF;
+      border-color: $primary;
+    }
+
+    &:hover:not(.active) {
+      background: $hover;
+      color: $text;
+    }
+  }
+}
+
+// 内容区（滚动）
+.panel-content {
+  flex: 1;
+  width: 100%;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  gap: 12px;
+  padding-right: 4px;
+
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $border;
+    border-radius: 2px;
+  }
+
+  // 空状态
+  .empty-state {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+    color: $text-light;
+    font-size: 14px;
+
+    .empty-icon {
+      font-size: 40px;
+      margin-bottom: 8px;
+    }
+  }
+
+  // 卡片基础样式
+  .card-item {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 4px;
+    border: 1px solid $border;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    &:hover {
+      border-color: $primary;
+      box-shadow: 0 0 0 2px rgba(255,77,41,0.1);
+      transform: translateY(-2px);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card-name {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 2px 4px;
+      font-size: 12px;
+      color: #FFF;
+      background: rgba(0,0,0,0.5);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    // VIP标识
+    .vip-tag {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      padding: 2px 4px;
+      font-size: 10px;
+      color: #FFD700;
+      background: rgba(0,0,0,0.5);
+      border-radius: 2px;
+    }
+  }
+}
+
+// 按钮基础样式
+.panel-btn {
+  width: 100%;
+  height: 36px;
+  line-height: 36px;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  outline: none;
+  margin-bottom: 12px;
+
+  // 主按钮（阿里橙）
+  &.primary {
+    background: $primary;
+    color: #FFF;
+
+    &:hover {
+      background: #E64322;
+    }
+
+    &:disabled {
+      background: $primary-light;
+      color: $text-light;
+      cursor: not-allowed;
+    }
+  }
+
+  // 次要按钮
+  &.secondary {
+    background: $bg;
+    color: $text;
+    border: 1px solid $border;
+
+    &:hover {
+      background: $hover;
+      border-color: $primary;
+      color: $primary;
+    }
+  }
+
+  // 危险按钮
+  &.danger {
+    background: $danger;
+    color: #FFF;
+
+    &:hover {
+      background: #D43636;
+    }
+  }
+}
+
+// 表单输入框（工具/AI面板用）
+.panel-input {
+  width: 100%;
+  height: 32px;
+  border: 1px solid $border;
+  border-radius: 4px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  font-size: 14px;
+  color: $text;
+  margin-bottom: 8px;
+  outline: none;
+  transition: all 0.2s;
+
+  &:focus {
+    border-color: $primary;
+    box-shadow: 0 0 0 2px rgba(255,77,41,0.1);
+  }
+
+  &.textarea {
+    height: 80px;
+    resize: none;
+    padding: 8px 12px;
+    line-height: 1.5;
+  }
+}
+
+// 功能按钮组（多按钮横向）
+.btn-group {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 12px;
+
+  .panel-btn {
+    flex: 1;
+    margin-bottom: 0;
+  }
+}
+
+// 形状元素按钮（ElementPanel用）
+.shape-btn {
+  width: 100%;
+  height: 60px;
+  border: 1px solid $border;
+  border-radius: 4px;
+  background: $bg;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: $text;
+
+  &:hover {
+    border-color: $primary;
+    background: $primary-light;
+    color: $primary;
+  }
+
+  .shape-icon {
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+}
+
+// 我的作品卡片（MinePanel用）
+.work-card {
+  width: 100%;
+  border: 1px solid $border;
+  border-radius: 4px;
+  padding: 12px;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+  transition: all 0.2s;
+
+  &:hover {
+    border-color: $primary;
+    box-shadow: 0 0 0 2px rgba(255,77,41,0.1);
+  }
+
+  .work-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: $text;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .work-time {
+    font-size: 12px;
+    color: $text-light;
+    margin-bottom: 8px;
+  }
+
+  .work-actions {
+    display: flex;
+    gap: 8px;
+
+    .action-btn {
+      flex: 1;
+      height: 28px;
+      line-height: 28px;
+      text-align: center;
+      font-size: 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.2s;
+
+      &.open {
+        background: $primary-light;
+        color: $primary;
+        border: 1px solid $primary;
+      }
+
+      &.delete {
+        background: #FFF1F0;
+        color: $danger;
+        border: 1px solid $danger;
+      }
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+  }
+}

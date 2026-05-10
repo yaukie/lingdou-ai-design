@@ -1,0 +1,98 @@
+// 引入全局变量
+@import '../../assets/styles/common.scss';
+
+.editor-header {
+  height: 60px;
+  padding: 0 $spacing-24;
+  @include flex-between;
+  background: #fff;
+  border-bottom: 1px solid $gray-300;
+  box-shadow: $shadow-sm;
+  z-index: 100;
+  position: relative;
+
+  .header-logo {
+    h2 {
+      margin: 0;
+      color: $primary; // 阿里橙logo文字
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+  }
+
+  .header-toolbar {
+    display: flex;
+    align-items: center;
+    gap: $spacing-12;
+
+    .header-btn {
+      @include btn-base;
+      padding: $spacing-6 $spacing-12; // 适配头部紧凑布局
+      border: 1px solid $gray-300;
+      background: #fff;
+      color: $gray-700;
+
+      &:hover {
+        background: $gray-100;
+        border-color: $gray-400;
+      }
+      &.dropdown-toggle {
+        display: flex;
+        align-items: center;
+        gap: $spacing-4;
+        &::after {
+          content: "▼";
+          font-size: 10px;
+          color: $gray-600;
+        }
+      }
+      // 阿里橙主按钮
+      &.header-btn-primary {
+        background: $primary;
+        color: #fff;
+        border-color: $primary;
+        &:hover {
+          background: $primary-dark;
+          border-color: $primary-dark;
+        }
+      }
+    }
+
+    .dropdown {
+      position: relative;
+      &:hover .dropdown-menu {
+        display: block;
+      }
+
+      .dropdown-menu {
+        position: absolute;
+        top: calc(100% + $spacing-4);
+        right: 0;
+        min-width: 160px;
+        background: #fff;
+        border: 1px solid $gray-300;
+        border-radius: $radius-base;
+        box-shadow: $shadow-base;
+        z-index: 200;
+        display: none;
+        padding: $spacing-4 0;
+
+        &.scale-menu {
+          min-width: 100px;
+        }
+
+        .dropdown-item {
+          padding: $spacing-8 $spacing-16;
+          cursor: pointer;
+          font-size: 14px;
+          color: $gray-700;
+          &:hover {
+            background: $primary-light; // 阿里橙浅背景hover
+            color: $primary;
+          }
+        }
+      }
+    }
+  }
+}

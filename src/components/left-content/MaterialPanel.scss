@@ -1,0 +1,32 @@
+// 引入全局变量
+@import '../../../assets/styles/common.scss';
+
+.material-panel {
+  @include flex-column;
+
+  .material-item {
+    @include flex-column;
+    gap: $spacing-4;
+    cursor: pointer;
+    align-items: center;
+
+    .material-thumb {
+      width: 60px;
+      height: 60px;
+      @include flex-center;
+      border: 1px solid $gray-300;
+      border-radius: $radius-base;
+      overflow: hidden;
+      &:hover {
+        border-color: $primary;
+      }
+    }
+    .material-name {
+      font-size: 12px;
+      color: $gray-700;
+      @include ellipsis;
+      width: 100%;
+      text-align: center;
+    }
+  }
+}

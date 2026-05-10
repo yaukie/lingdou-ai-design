@@ -1,0 +1,68 @@
+// 引入全局变量
+@import '../../../assets/styles/common.scss';
+
+.text-panel {
+  @include flex-column;
+  gap: $spacing-24;
+
+  .text-type {
+    @include flex-column;
+    gap: $spacing-12;
+
+    .type-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: $gray-900;
+      padding-bottom: $spacing-4;
+      border-bottom: 1px solid $gray-300;
+    }
+    .type-btns {
+      display: flex;
+      gap: $spacing-8;
+      flex-wrap: wrap;
+
+      .text-btn {
+        @include btn-base;
+        flex: 1;
+        min-width: 80px;
+        border: 1px solid $gray-300;
+        background: #fff;
+        color: $gray-700;
+        &:hover {
+          background: $primary-light;
+          border-color: $primary;
+          color: $primary;
+        }
+      }
+    }
+  }
+
+  .art-font-list {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-12;
+    height: calc(100% - 180px);
+    overflow-y: auto;
+
+    .art-font-item {
+      padding: $spacing-12;
+      @include card;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      &:hover {
+        border-color: $primary;
+        background: $primary-light;
+      }
+      .font-preview {
+        font-size: 18px;
+        text-align: center;
+        margin-bottom: $spacing-8;
+      }
+      .font-name {
+        font-size: 12px;
+        color: $gray-700;
+        text-align: center;
+      }
+    }
+  }
+}
