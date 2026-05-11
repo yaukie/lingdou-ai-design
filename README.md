@@ -20,7 +20,7 @@
 ![灵豆设计预览图](https://www.lingdou.top/lingdou/bg_index.png)
 ## AI Design 编辑预览
 - 地址1：[灵豆设计在线编辑](https://www.lingdou.top/ld-ai-design/#/editor)
-- 备用地址：[灵豆设计备用编辑](https://www.yuenbin.com.cn/ld-ai-design/#/editor)
+- 备用地址：[灵豆设计备用编辑](https://www.yuenbin.com.cn/ld-ai-design/#/editor)  
 ![灵豆设计预览图](https://www.lingdou.top/lingdou/bg_editor.png)
 ## 核心AI功能（两大核心模块）
 ### 一、AI创作模块（画布+生成+抠图，高效出图）
