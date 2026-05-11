@@ -3,8 +3,7 @@
 <h3>Ld Ai Design</h3>  
 
 [![MIT License](https://gitee.com/yaukie/lingdou-ai-design/raw/master/folder/license-MIT-brightgreen.png)](./LICENSE)
-[![Arco Design](https://gitee.com/yaukie/lingdou-ai-design/raw/master/folder/2.53.3-brightgreen.png)](https://arco.
-design/vue)
+[![Arco Design](https://gitee.com/yaukie/lingdou-ai-design/raw/master/folder/2.53.3-brightgreen.png)](https://arco.design/vue)
 [![Vue](https://gitee.com/yaukie/lingdou-ai-design/raw/master/folder/3.3.10-brightgreen.png)](https://vuejs.org)
 [![Vite](https://gitee.com/yaukie/lingdou-ai-design/raw/master/folder/4.5.1-brightgreen.png)](https://vitejs.dev)
 </div>
