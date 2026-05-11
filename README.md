@@ -6,7 +6,7 @@
 [![Arco Design](https://img.shields.io/badge/arco--design-^2.53.3-brightgreen)](https://arco.design/vue)
 [![Vue](https://img.shields.io/badge/vue-^3.3.10-brightgreen)](https://vuejs.org)
 [![Vite](https://img.shields.io/badge/vite-^4.5.1-brightgreen)](https://vitejs.dev)
-
+</div>
 ## 简介
 
 灵豆设计（Lingdou Ai Design）是一款免费开源的专业设计工具，基于Vue3、Vite4、TypeScript
@@ -14,19 +14,14 @@
 
 ## 官网地址
 - [文档预览](https://www.lingdou.top/ld-ai-design/#/landing)
-
 ## AI Design 管理端预览  
-![灵豆设计预览图](http://www.lingdou.top/lingdou/bg_admin.png)
-
+![灵豆设计预览图](https://www.lingdou.top/lingdou/bg_admin.png)
 ## AI Design 首页预览  
 ![灵豆设计预览图](https://www.lingdou.top/lingdou/bg_index.png)
-
 ## AI Design 编辑预览
 - 地址1：[灵豆设计在线编辑](https://www.lingdou.top/ld-ai-design/#/editor)
 - 备用地址：[灵豆设计备用编辑](https://www.yuenbin.com.cn/ld-ai-design/#/editor)
-
 ![灵豆设计预览图](https://www.lingdou.top/lingdou/bg_editor.png)
-
 ## 核心AI功能（两大核心模块）
 ### 一、AI创作模块（画布+生成+抠图，高效出图）
 - **AI画布赋能**：深度适配PSD、JSON文件导入，智能解析图层、文本、蒙版等元素，联动AI能力实现“一键智能排版”，简化复杂设计操作，降低专业门槛，新手也能快速上手。  
@@ -40,14 +35,11 @@
 - **AI图片生成**AI 辅助图片编辑，智能一键精修，智能 AI 加持，专业图片编辑与质感润色，依托 AI 技术，轻松完成图片编辑美化。  
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_014.png)
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_015.png)
-
 - **AI文生图+AI图生图**：支持文本描述直接生成设计素材（AI文生图），可根据现有图片进行风格迁移、内容补全、细节优化（AI图生图），无需手动绘制，大幅提升设计效率，丰富创作灵感。  
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_02.png)
-
 - **AI抠图**：智能识别图片主体与背景，一键完成抠图操作，支持精细调整边缘，适配海报、名片、电商图等多场景抠图需求，替代繁琐的手动抠图流程。  
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_03.png)
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_031.png)
-
 ### 二、AI管理模块（模型+版本+对话，有序可控）
 - **AI模型接入与管理**：支持多类AI模型灵活接入，可对已接入模型进行统一管理、权限分配，适配不同设计场景的AI能力需求，无需重复开发适配。  
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_04.png)
@@ -55,7 +47,6 @@
 - **AI版本控制**：自动记录AI创作、模型调整的每一个版本，支持版本回溯、对比，可随时恢复历史最优版本，避免误操作导致的设计损失，保障设计流程可控。  
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_05.png)
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_051.png)
-
 - **AI配置及管理**：支持通过自然语言对话下达设计指令，智能解读需求并转化为设计操作，同时记录对话历史，可回溯需求要点，实现“自然语言控设计”，提升操作便捷度。  
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_06.png)
   ![灵豆设计预览图](https://www.lingdou.top/lingdou/ai_061.png)
@@ -120,6 +111,19 @@ Tips: 🕙筹划中 🔲筹备中 🚧进行中 ✅已完成
   - ✅ AI 智能生成专业商品图
   - ✅ 一键制作高清电商商品图
   - ✅ AI 商品图精修与场景生成
+- 🕙 AI视频生成
+  - 🕙 AI 一键成片生成 
+    - 🕙图文 / 文案 / 静态图一键生成动态视频，智能匹配画面镜头、场景素材与叙事逻辑，快速产出剧情、好物、口播、风景各类短视频。
+  - 🕙 全维度画质智能润色 
+    - AI 超清修复、智能降噪、提亮暗部、矫正偏色过曝，自动优化光影对比度；人物美颜塑形、画面细节增强，原生画质一键提档。
+  - 🕙 智能运镜与动态优化 
+    - 🕙自动为静态画面、原片添加专业推拉、环绕、跟随、变焦运镜；智能防抖稳帧、平滑镜头轨迹，告别画面僵硬抖动。
+  - 🕙 AI 智能剪辑节奏润色 
+    - 🕙自动裁剪冗余片段、智能构图裁切、自适应主流比例；贴合音乐节拍自动卡点转场，优化整体叙事节奏。
+  - 🕙 风格模板一键美化 
+    - 🕙内置电影感、氛围感、潮流短视频、商务简约等专属风格，一键套用滤镜、色调、转场和特效，统一整片视觉调性。
+  - 🕙 画面细节无痕精修 
+    - 🕙内AI 智能去除杂物、水印、多余元素，背景虚化替换、局部画面修补，无痕修复画面瑕疵，精致度拉满。
 - ✅ JSON导入
 - ✅ 多页面支持
 - ✅ 快捷键支持（部分功能）
