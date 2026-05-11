@@ -2,10 +2,11 @@
 <h2>灵豆设计</h2>  
 <h3>Ld Ai Design</h3>  
 
-[![MIT License](https://img.shields.io/badge/license-MIT-brightgreen)](./LICENSE)
-[![Arco Design](https://img.shields.io/badge/arco--design-^2.53.3-brightgreen)](https://arco.design/vue)
-[![Vue](https://img.shields.io/badge/vue-^3.3.10-brightgreen)](https://vuejs.org)
-[![Vite](https://img.shields.io/badge/vite-^4.5.1-brightgreen)](https://vitejs.dev)
+[![MIT License](https://gitee.com/yaukie/lingdou-ai-design/raw/master/folder/license-MIT-brightgreen.png)](./LICENSE)
+[![Arco Design](https://gitee.com/yaukie/lingdou-ai-design/raw/master/folder/2.53.3-brightgreen.png)](https://arco.
+design/vue)
+[![Vue](https://gitee.com/yaukie/lingdou-ai-design/raw/master/folder/3.3.10-brightgreen.png)](https://vuejs.org)
+[![Vite](https://gitee.com/yaukie/lingdou-ai-design/raw/master/folder/4.5.1-brightgreen.png)](https://vitejs.dev)
 </div>
 
 ## 简介
