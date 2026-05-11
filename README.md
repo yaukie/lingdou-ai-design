@@ -7,8 +7,8 @@
 [![Vue](https://img.shields.io/badge/vue-^3.3.10-brightgreen)](https://vuejs.org)
 [![Vite](https://img.shields.io/badge/vite-^4.5.1-brightgreen)](https://vitejs.dev)
 </div>
-## 简介
 
+## 简介
 灵豆设计（Lingdou Ai Design）是一款免费开源的专业设计工具，基于Vue3、Vite4、TypeScript
 等主流技术开发，开箱即用、轻便高效。相较于传统设计工具，它精准破解“操作繁琐、耗时费力”“多元素多页面管理混乱”两大核心痛点，更以AI能力为核心亮点，重点打造AI创作与AI管理两大模块，重构设计全流程，兼顾专业性与易用性。
 
